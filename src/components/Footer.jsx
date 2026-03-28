@@ -30,12 +30,12 @@ export default function Footer() {
           >
             <span className="inline-flex items-center gap-2 hover:text-white/60 transition-colors cursor-pointer">
               <Mail className="w-4 h-4" />
-              Contact Organizer
+              Devansh Singhai
             </span>
-            <span className="inline-flex items-center gap-2 hover:text-white/60 transition-colors cursor-pointer">
+            <a href="tel:8850419004" className="inline-flex items-center gap-2 hover:text-white/60 transition-colors cursor-pointer">
               <Phone className="w-4 h-4" />
-              Get in Touch
-            </span>
+              8850419004 / 7974033305
+            </a>
           </motion.div>
 
           {/* Made with love */}
