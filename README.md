@@ -1,6 +1,6 @@
 # Goa Trip 2026
 
-A premium, visually stunning React website for a group Goa trip plan. Built with React, Vite, Tailwind CSS, and Framer Motion.
+A premium, visually stunning React website for our team trip from Bombay to Goa 2026. Built with React, Vite, Tailwind CSS, and Framer Motion.
 
 ## Quick Start
 
