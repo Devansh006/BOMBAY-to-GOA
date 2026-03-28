@@ -1,0 +1,11 @@
+node_modules
+dist
+.node
+.git-portable
+npm.tgz
+npm.tar
+mingit.zip
+node-portable.zip
+package/
+*.log
+.DS_Store
